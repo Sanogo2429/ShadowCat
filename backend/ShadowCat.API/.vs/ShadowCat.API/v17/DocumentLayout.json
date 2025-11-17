@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShadowCat.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80ADAE25-6B6D-445E-8157-06A978EC20B6}|..\\ShawdowCat.Test\\ShawdowCat.Test.csproj|c:\\users\\peter\\onedrive - groupe esiea\\s4\\repo\\shadowcat\\backend\\shawdowcat.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01FAF481-CE55-4BC5-BEF1-E3342704C03F}|..\\ShawdowCat.Data\\ShawdowCat.Data.csproj|c:\\users\\peter\\onedrive - groupe esiea\\s4\\repo\\shadowcat\\backend\\shawdowcat.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E58C55-7A91-4DC1-8870-985036350D67}|..\\ShadowCat.Core\\ShadowCat.Core.csproj|c:\\users\\peter\\onedrive - groupe esiea\\s4\\repo\\shadowcat\\backend\\shadowcat.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BAB2E0-52C1-4413-888A-5977EA99B77B}|..\\ShadowCat.Business\\ShadowCat.Business.csproj|c:\\users\\peter\\onedrive - groupe esiea\\s4\\repo\\shadowcat\\backend\\shadowcat.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 53,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShadowCat.Business\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\ShadowCat.Business\\Class1.cs",
+              "ToolTip": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShadowCat.Business\\Class1.cs",
+              "RelativeToolTip": "..\\ShadowCat.Business\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:56:37.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShadowCat.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\ShadowCat.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShadowCat.Core\\Class1.cs",
+              "RelativeToolTip": "..\\ShadowCat.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:57:21.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShawdowCat.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\ShawdowCat.Data\\Class1.cs",
+              "ToolTip": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShawdowCat.Data\\Class1.cs",
+              "RelativeToolTip": "..\\ShawdowCat.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:57:54.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShawdowCat.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\ShawdowCat.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\peter\\OneDrive - Groupe ESIEA\\S4\\repo\\SHADOWCAT\\backend\\ShawdowCat.Test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\ShawdowCat.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:58:44.548Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 347,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
