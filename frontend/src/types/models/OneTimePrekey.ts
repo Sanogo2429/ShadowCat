@@ -1,3 +1,5 @@
+// src/types/models/OneTimePreKey.ts
+
 import { PreKeyBundle } from "./PreKeyBundle";
 
 export interface OneTimePreKey {
@@ -6,7 +8,7 @@ export interface OneTimePreKey {
     keyId: number;
     publicKey: string;
     isUsed: boolean;
-    usedAt?: string; // date optionnelle
+    usedAt?: string;          // Optionnel avec ?
     createdAt: string;
     preKeyBundle?: PreKeyBundle;
 }

@@ -2,9 +2,15 @@
   "ExpandedNodes": [
     "",
     "\\src",
-    "\\src\\contexts",
-    "\\src\\services",
-    "\\src\\types"
+    "\\src\\algorithms",
+    "\\src\\config",
+    "\\src\\hooks",
+    "\\src\\pages",
+    "\\src\\pages\\auth",
+    "\\src\\types",
+    "\\src\\types\\models",
+    "\\src\\utils"
   ],
+  "SelectedNode": "\\src\\services\\userService.ts",
   "PreviewInSolutionExplorer": false
 }

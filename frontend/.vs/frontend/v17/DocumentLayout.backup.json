@@ -46,8 +46,7 @@
               "RelativeToolTip": "src\\types\\OneTimePreKey.ts",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-11-17T09:12:02.433Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T09:12:02.433Z"
             },
             {
               "$type": "Document",
@@ -59,8 +58,7 @@
               "RelativeToolTip": "src\\types\\PreKeyBundle.ts",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-11-17T09:11:24.295Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T09:11:24.295Z"
             },
             {
               "$type": "Document",
@@ -72,8 +70,7 @@
               "RelativeToolTip": "tsconfig.json",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-13T20:50:24.266Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-13T20:50:24.266Z"
             },
             {
               "$type": "Document",
@@ -85,8 +82,7 @@
               "RelativeToolTip": "src\\services\\userService.ts",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-11-13T19:53:33.408Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-13T19:53:33.408Z"
             },
             {
               "$type": "Document",
@@ -96,7 +92,7 @@
               "RelativeDocumentMoniker": "src\\types\\user.ts",
               "ToolTip": "C:\\Users\\Mohamed ismael\\source\\repos\\shadowcat\\shadowcat\\SHADOWCAT\\frontend\\src\\types\\user.ts",
               "RelativeToolTip": "src\\types\\user.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
               "WhenOpened": "2025-11-13T19:36:46.877Z",
               "EditorCaption": ""
@@ -111,8 +107,7 @@
               "RelativeToolTip": "index.html",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-11-13T18:45:36.232Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-13T18:45:36.232Z"
             }
           ]
         }

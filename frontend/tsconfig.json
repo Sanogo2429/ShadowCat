@@ -1,28 +1,23 @@
 {
   "compilerOptions": {
-    /* Langage et compatibilité */
-    "target": "es2020", // permet async/await et Object.values
-    "lib": [ "dom", "es2020" ], // types pour navigateur + ES2020
+    "target": "es2020",
+    "lib": [ "dom", "es2020" ],
 
-    /* Modules */
-    "module": "commonjs", // classique, pas besoin de .js dans les imports
-    "moduleResolution": "node", // résout les modules comme avant
+    /* Le changement critique */
+    "module": "esnext",
+    "moduleResolution": "node",
 
-    /* Sortie */
-    "outDir": "./dist", // dossier de sortie compilé
-    "rootDir": "./src", // dossier source
+    "outDir": "./dist",
+    "rootDir": "./src",
 
-    /* Vérifications de type strictes */
     "strict": true,
     "noImplicitAny": false,
     "strictNullChecks": true,
     "forceConsistentCasingInFileNames": true,
 
-    /* Interopérabilité */
     "esModuleInterop": true,
     "skipLibCheck": true,
 
-    /* JSX (React) */
     "jsx": "react-jsx"
   },
   "include": [ "src" ],

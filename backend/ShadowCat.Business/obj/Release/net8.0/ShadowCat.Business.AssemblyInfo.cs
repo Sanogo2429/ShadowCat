@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShadowCat.Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8897d12e263894a15698a58c17cc51263cf63f25")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34d06ca919615174c9a135de10acc876f845082f")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShadowCat.Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShadowCat.Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
